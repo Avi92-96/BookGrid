@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+.midnight-glow-top {
+  background: radial-gradient(
+    ellipse 75% 45% at 50% -5%,
+    rgba(37, 99, 235, 0.22),
+    rgba(29, 78, 216, 0.08) 45%,
+    transparent 75%
+  );
+}
+
+.midnight-glow-bottom {
+  background: radial-gradient(
+    ellipse 65% 35% at 50% 105%,
+    rgba(29, 78, 216, 0.14),
+    transparent 70%
+  );
+}

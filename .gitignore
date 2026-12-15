@@ -1,0 +1,15 @@
+# Environment variables (keep *.env.example tracked)
+.env
+**/.env
+!*.env.example
+!**/.env.example
+
+# Dependencies & build outputs
+node_modules/
+**/node_modules/
+frontend/dist/
+backend/target/
+
+# IDE & OS files
+.idea/
+.DS_Store
