@@ -1,4 +1,9 @@
-target
+target/
 .env
-.git
+.env.*
+!.env.example
+.git/
 .gitignore
+.idea/
+.vscode/
+.DS_Store

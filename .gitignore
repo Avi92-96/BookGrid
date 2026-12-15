@@ -13,3 +13,5 @@ backend/target/
 # IDE & OS files
 .idea/
 .DS_Store
+.neon
+.env.local
