@@ -10,7 +10,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/orders")
-@CrossOrigin(origins = {"http://localhost:5173", "http://127.0.0.1:5173"})
+@CrossOrigin(origins = {"https://book-grid.vercel.app", "http://localhost:5173", "http://127.0.0.1:5173"})
 public class OrderController {
 
     private final OrderService orderService;
