@@ -30,7 +30,7 @@ export function Hero({ books, searchQuery, onSearchChange, isAdmin }: HeroProps)
       <p className="mx-auto mt-3 max-w-xl text-sm text-slate-600 sm:text-base dark:text-zinc-400">
         {isAdmin
           ? 'Manage titles, update stock levels, and track inventory value in ₹.'
-          : 'Browse 30+ titles across programming, fiction, self-help, finance, science, history, and classics — priced in ₹.'}
+          : 'Browse 30+ titles across programming, fiction, self-help, finance, science, history, and classics.'}
       </p>
 
       <div className="relative mx-auto mt-6 max-w-xl">
